@@ -68,7 +68,7 @@ type nul > .zhlintrc.json
 zhlint <文件名> --config .zhlintrc.json
 ```
 
-上面的命令用于显示目标文档的格式问题。
+上面的命令用于显示目标文档的格式问题，不会对内容进行任何改动。
 
 ```
 zhlint <文件名> --fix --config .zhlintrc.json
