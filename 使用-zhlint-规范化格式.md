@@ -1,10 +1,10 @@
 [zhlint](https://github.com/Jinjiang/zhlint) 是一个用于中文的格式风格检查工具，通过使用 zhlint，可以跟据配置自动修正 Markdown 格式的文件，满足格式规范化的需求。
 
-下面的教程是以 macOS 系统为基准，大部分命令在 Windows 也基本可用，但可能会出现一些细节差异。
+下面的教程是以 macOS 系统为基准，所有命令保证在 macOS 可用，大部分命令在 Windows 也基本可用，但可能会出现一些细节差异。
 
 ## 安装 zhlint
 
-打开终端（Windows 的命令提示符）
+打开终端（Windows 打开命令提示符）
 
 通过 `npm` 或 `yarn` 安装
 
