@@ -53,7 +53,8 @@ type nul > .zhlintrc.json
   "rules": {
     "unifiedPunctuation": "traditional",
     "spaceOutsideHalfQuote": false,
-    "halfWidthPunctuation": "（）"
+    "halfWidthPunctuation": "（）",
+    "skipZhUnits": " "
   }
 }
 ```
